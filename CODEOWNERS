@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @skypianox
+/src/backend/database.py      @skypianox
+/src/backend/routers/auth.py  @skypianox
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @skypianox
